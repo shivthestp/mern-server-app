@@ -1,0 +1,6 @@
+# 🔑 Environment Variables
+.env
+*.log
+
+# 📦 Dependency folders
+/node_modules
